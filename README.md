@@ -40,6 +40,10 @@ Interested in contributing to open-source projects, collaborating with developer
   <a href="https://github.com/itsrazakhan">GitHub</a>
   •
   <a href="mailto:itsrazakhan123@gmail.com">Email</a>
+  •
+  <a href="https://tiktok.com/@itsraza.khan">
+  TikTok
+  </a>
 </p>
 
 ---
